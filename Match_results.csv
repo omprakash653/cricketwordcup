@@ -1,0 +1,46 @@
+team1,team2,winner,margin,ground,matchDate,Match ID,Stage,T1 Code,T2 CODE,Match
+Namibia,Sri Lanka,Namibia,55 runs,Geelong,00:00.0,T20I # 1823,Qualifier,NMB,SL,NMB vs SL
+Netherlands,U.A.E.,Netherlands,3 wickets,Geelong,00:00.0,T20I # 1825,Qualifier,NT,UAE,NT vs UAE
+Scotland,West Indies,Scotland,42 runs,Hobart,00:00.0,T20I # 1826,Qualifier,SCT,WI,SCT vs WI
+Ireland,Zimbabwe,Zimbabwe,31 runs,Hobart,00:00.0,T20I # 1828,Qualifier,IRE,ZIM,IRE vs ZIM
+Namibia,Netherlands,Netherlands,5 wickets,Geelong,00:00.0,T20I # 1830,Qualifier,NMB,NT,NMB vs NT
+Sri Lanka,U.A.E.,Sri Lanka,79 runs,Geelong,00:00.0,T20I # 1832,Qualifier,SL,UAE,SL vs UAE
+Ireland,Scotland,Ireland,6 wickets,Hobart,00:00.0,T20I # 1833,Qualifier,IRE,SCT,IRE vs SCT
+West Indies,Zimbabwe,West Indies,31 runs,Hobart,00:00.0,T20I # 1834,Qualifier,WI,ZIM,WI vs ZIM
+Netherlands,Sri Lanka,Sri Lanka,16 runs,Geelong,00:00.0,T20I # 1835,Qualifier,NT,SL,NT vs SL
+Namibia,U.A.E.,U.A.E.,7 runs,Geelong,00:00.0,T20I # 1836,Qualifier,NMB,UAE,NMB vs UAE
+Ireland,West Indies,Ireland,9 wickets,Hobart,00:00.0,T20I # 1837,Qualifier,IRE,WI,IRE vs WI
+Scotland,Zimbabwe,Zimbabwe,5 wickets,Hobart,00:00.0,T20I # 1838,Qualifier,SCT,ZIM,SCT vs ZIM
+Australia,New Zealand,New Zealand,89 runs,Sydney,00:00.0,T20I # 1839,Super 12,AUS,NZ,AUS vs NZ
+Afghanistan,England,England,5 wickets,Perth,00:00.0,T20I # 1840,Super 12,AFG,ENG,AFG vs ENG
+Ireland,Sri Lanka,Sri Lanka,9 wickets,Hobart,00:00.0,T20I # 1841,Super 12,IRE,SL,IRE vs SL
+India,Pakistan,India,4 wickets,Melbourne,00:00.0,T20I # 1842,Super 12,IND,PAK,IND vs PAK
+Bangladesh,Netherlands,Bangladesh,9 runs,Hobart,00:00.0,T20I # 1843,Super 12,BAN,NT,BAN vs NT
+South Africa,Zimbabwe,no result,,Hobart,00:00.0,T20I # 1844,Super 12,SAF,ZIM,SAF vs ZIM
+Australia,Sri Lanka,Australia,7 wickets,Perth,00:00.0,T20I # 1845,Super 12,AUS,SL,AUS vs SL
+England,Ireland,Ireland,5 runs,Melbourne,00:00.0,T20I # 1846,Super 12,ENG,IRE,ENG vs IRE
+Afghanistan,New Zealand,abandoned,,Melbourne,00:00.0,T20I # 1846a,Super 12,AFG,NZ,AFG vs NZ
+Bangladesh,South Africa,South Africa,104 runs,Sydney,00:00.0,T20I # 1847,Super 12,BAN,SAF,BAN vs SAF
+India,Netherlands,India,56 runs,Sydney,00:00.0,T20I # 1848,Super 12,IND,NT,IND vs NT
+Pakistan,Zimbabwe,Zimbabwe,1 run,Perth,00:00.0,T20I # 1849,Super 12,PAK,ZIM,PAK vs ZIM
+Afghanistan,Ireland,abandoned,,Melbourne,00:00.0,T20I # 1849a,Super 12,AFG,IRE,AFG vs IRE
+Australia,England,abandoned,,Melbourne,00:00.0,T20I # 1849b,Super 12,AUS,ENG,AUS vs ENG
+New Zealand,Sri Lanka,New Zealand,65 runs,Sydney,00:00.0,T20I # 1850,Super 12,NZ,SL,NZ vs SL
+Bangladesh,Zimbabwe,Bangladesh,3 runs,Brisbane,00:00.0,T20I # 1851,Super 12,BAN,ZIM,BAN vs ZIM
+Netherlands,Pakistan,Pakistan,6 wickets,Perth,00:00.0,T20I # 1852,Super 12,NT,PAK,NT vs PAK
+India,South Africa,South Africa,5 wickets,Perth,00:00.0,T20I # 1853,Super 12,IND,SAF,IND vs SAF
+Australia,Ireland,Australia,42 runs,Brisbane,00:00.0,T20I # 1855,Super 12,AUS,IRE,AUS vs IRE
+Afghanistan,Sri Lanka,Sri Lanka,6 wickets,Brisbane,00:00.0,T20I # 1856,Super 12,AFG,SL,AFG vs SL
+England,New Zealand,England,20 runs,Brisbane,00:00.0,T20I # 1858,Super 12,ENG,NZ,ENG vs NZ
+Netherlands,Zimbabwe,Netherlands,5 wickets,Adelaide,00:00.0,T20I # 1859,Super 12,NT,ZIM,NT vs ZIM
+Bangladesh,India,India,5 runs,Adelaide,00:00.0,T20I # 1860,Super 12,BAN,IND,BAN vs IND
+Pakistan,South Africa,Pakistan,33 runs,Sydney,00:00.0,T20I # 1861,Super 12,PAK,SAF,PAK vs SAF
+Ireland,New Zealand,New Zealand,35 runs,Adelaide,00:00.0,T20I # 1862,Super 12,IRE,NZ,IRE vs NZ
+Australia,Afghanistan,Australia,4 runs,Adelaide,00:00.0,T20I # 1864,Super 12,AUS,AFG,AUS vs AFG
+England,Sri Lanka,England,4 wickets,Sydney,00:00.0,T20I # 1867,Super 12,ENG,SL,ENG vs SL
+Netherlands,South Africa,Netherlands,13 runs,Adelaide,00:00.0,T20I # 1871,Super 12,NT,SAF,NT vs SAF
+Bangladesh,Pakistan,Pakistan,5 wickets,Adelaide,00:00.0,T20I # 1872,Super 12,BAN,PAK,BAN vs PAK
+India,Zimbabwe,India,71 runs,Melbourne,00:00.0,T20I # 1873,Super 12,IND,ZIM,IND vs ZIM
+New Zealand,Pakistan,Pakistan,7 wickets,Sydney,00:00.0,T20I # 1877,Super 12,NZ,PAK,NZ vs PAK
+England,India,England,10 wickets,Adelaide,00:00.0,T20I # 1878,Super 12,ENG,IND,ENG vs IND
+England,Pakistan,England,5 wickets,Melbourne,00:00.0,T20I # 1879,Super 12,ENG,PAK,ENG vs PAK
